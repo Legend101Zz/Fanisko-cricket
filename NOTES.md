@@ -7,3 +7,6 @@ Working notes for Fanisko-cricket.
 
 ### 2023-07-12
 - Validate the lint rule so the ordering holds across runs.
+
+### 2023-11-29
+- Tighten the health endpoint so a stale cache cannot outlive its source.
