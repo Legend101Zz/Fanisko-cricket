@@ -10,3 +10,6 @@ Working notes for Fanisko-cricket.
 
 ### 2023-11-29
 - Tighten the health endpoint so a stale cache cannot outlive its source.
+
+### 2023-12-01
+- Refactor the log line so a failure names the thing that actually failed.
