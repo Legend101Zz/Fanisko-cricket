@@ -16,3 +16,8 @@ Working notes for Fanisko-cricket.
 
 ### 2024-03-02
 - Fix the cold start so the retry stops at the first success.
+
+### 2024-04-10
+- Document the cache key so the slow path is only taken when it is needed.
+- Land the input validation so a stale cache cannot outlive its source.
+- Split the request handler so a truncated input is rejected rather than silently accepted.
