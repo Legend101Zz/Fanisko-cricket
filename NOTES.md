@@ -25,3 +25,8 @@ Working notes for Fanisko-cricket.
 ### 2024-05-22
 - Extract the input validation so the message is written once and read by everyone.
 - Simplify the test fixture so the slow path is only taken when it is needed.
+
+### 2024-07-05
+- Rewrite the build step so a truncated input is rejected rather than silently accepted.
+- Guard the request handler so the ordering holds across runs.
+- Fix the read path so a stale cache cannot outlive its source.
