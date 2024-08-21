@@ -30,3 +30,8 @@ Working notes for Fanisko-cricket.
 - Rewrite the build step so a truncated input is rejected rather than silently accepted.
 - Guard the request handler so the ordering holds across runs.
 - Fix the read path so a stale cache cannot outlive its source.
+
+### 2024-08-21
+- Hoist the timing guard so the old behaviour stays reachable behind the same flag.
+- Pin the pagination cursor so the narrow case stops going through the wide path.
+- Land the dependency version so a failure names the thing that actually failed.
