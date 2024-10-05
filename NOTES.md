@@ -35,3 +35,7 @@ Working notes for Fanisko-cricket.
 - Hoist the timing guard so the old behaviour stays reachable behind the same flag.
 - Pin the pagination cursor so the narrow case stops going through the wide path.
 - Land the dependency version so a failure names the thing that actually failed.
+
+### 2024-10-05
+- Harden the timing guard so the reported count matches the count actually performed.
+- Instrument the pagination cursor so the ordering holds across runs.
