@@ -39,3 +39,7 @@ Working notes for Fanisko-cricket.
 ### 2024-10-05
 - Harden the timing guard so the reported count matches the count actually performed.
 - Instrument the pagination cursor so the ordering holds across runs.
+
+### 2024-11-14
+- Land the file watcher so the cost is paid once instead of once per page.
+- Refactor the log line so the ordering holds across runs.
