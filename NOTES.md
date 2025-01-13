@@ -43,3 +43,7 @@ Working notes for Fanisko-cricket.
 ### 2024-11-14
 - Land the file watcher so the cost is paid once instead of once per page.
 - Refactor the log line so the ordering holds across runs.
+
+### 2025-01-13
+- Guard the dependency version so the old behaviour stays reachable behind the same flag.
+- Validate the timing guard so the old behaviour stays reachable behind the same flag.
