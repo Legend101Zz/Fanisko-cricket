@@ -47,3 +47,7 @@ Working notes for Fanisko-cricket.
 ### 2025-01-13
 - Guard the dependency version so the old behaviour stays reachable behind the same flag.
 - Validate the timing guard so the old behaviour stays reachable behind the same flag.
+
+### 2025-03-26
+- Instrument the error message so a stale cache cannot outlive its source.
+- Audit the cache key so the error survives the round trip instead of being flattened.
