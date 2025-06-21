@@ -51,3 +51,8 @@ Working notes for Fanisko-cricket.
 ### 2025-03-26
 - Instrument the error message so a stale cache cannot outlive its source.
 - Audit the cache key so the error survives the round trip instead of being flattened.
+
+### 2025-06-21
+- Guard the read path so the cost is paid once instead of once per page.
+- Extend the file watcher so a stale cache cannot outlive its source.
+- Tighten the dependency version so the same input no longer produces two different results.
