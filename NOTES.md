@@ -56,3 +56,7 @@ Working notes for Fanisko-cricket.
 - Guard the read path so the cost is paid once instead of once per page.
 - Extend the file watcher so a stale cache cannot outlive its source.
 - Tighten the dependency version so the same input no longer produces two different results.
+
+### 2025-10-30
+- Extend the retry ladder so the cost is paid once instead of once per page.
+- Unify the dependency version so the slow path is only taken when it is needed.
